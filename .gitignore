@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+node_modules/
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+.cache/
+.DS_Store
+Thumbs.db
